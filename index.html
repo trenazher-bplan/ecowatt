@@ -423,6 +423,8 @@ section.chat[hidden]{display:none}
   .callbar.on~.chat-btn{bottom:80px}
 }
 @media(max-width:640px){section.chat{inset:0 0 auto 0;width:auto;height:100dvh;border-radius:0}}
+/* below 360px the two-column grids outgrow the screen and the phone zooms the whole page out */
+@media(max-width:359px){.devs,.terms{gap:8px}.dev{padding:11px 9px;gap:7px}.dev svg{width:20px;height:20px}.dev .t{font-size:13px}.terms div{padding:12px 9px;gap:8px;font-size:13px}.terms b{font-size:13.5px}.terms svg{width:28px;height:28px;padding:5px}}
 </style>
 </head>
 <body>
@@ -475,7 +477,7 @@ section.chat[hidden]{display:none}
       <div class="tl-scale"><span style="left:0">0</span><span style="left:25%">6 ч</span><span style="left:50%">12 ч</span><span style="left:75%">18 ч</span><span style="left:100%">24 ч</span></div>
       <div class="tl-row"><div class="tl-l">Обычно отключают</div><div class="tl-t"><i class="tl-b grey" style="left:8.3%;width:25%"><em>2–8 ч</em></i></div></div>
       <div class="tl-row"><div class="tl-l"><b>ИБП 1,5 кВт</b> держит котёл и свет</div><div class="tl-t"><i class="tl-b amber" style="left:0;width:33.3%"><em>от 8 ч</em></i></div></div>
-      <div class="tl-row"><div class="tl-l"><b>ИБП 6,5 кВт</b> держит весь дом</div><div class="tl-t"><i class="tl-b dark" style="left:0;width:62.5%"><em>от 15 ч</em></i></div></div>
+      <div class="tl-row"><div class="tl-l"><b>ИБП 6,5 кВт</b> держит котёл, насос, холодильник и свет</div><div class="tl-t"><i class="tl-b dark" style="left:0;width:62.5%"><em>от 15 ч</em></i></div></div>
       <div class="tl-row"><div class="tl-l">Закон допускает за раз</div><div class="tl-t"><i class="tl-mark" style="left:100%"></i><span class="tl-note">до 24 ч подряд</span></div></div>
     </div>
     <div class="why-grid one">
@@ -765,7 +767,7 @@ section.chat[hidden]{display:none}
     <h2 class="rv">Что спрашивают чаще всего</h2>
     <div class="faq-list rv">
       <details><summary>Подойдёт ли к моему котлу?</summary><p>Подходит к газовым котлам, которым для работы нужно электричество. На бесплатном выезде посмотрим ваш котёл и подберём модель — без сюрпризов.</p></details>
-      <details><summary>Сколько проработает котёл без света?</summary><p>ИБП 1,5 кВт держит газовый котёл и дежурный свет от 8 часов. ИБП 6,5 кВт держит котёл, насос скважины, холодильник и свет от 15 часов при нагрузке около 300 Вт. Чем больше приборов включено, тем меньше часов. Точно посчитать под ваш дом можно в калькуляторе выше.</p></details>
+      <details><summary>Сколько проработает котёл без света?</summary><p>ИБП 1,5 кВт держит газовый котёл и дежурный свет от 8 часов. ИБП 6,5 кВт держит котёл, насос скважины, холодильник и свет от 15 часов при нагрузке около 300 Вт. Чем больше приборов включено, тем меньше часов. Прикинуть можно в калькуляторе выше, точно посчитаем на выезде.</p></details>
       <details><summary>А если свет отключат дольше?</summary><p>Добавим аккумуляторы или поставим ёмче — хватит на сутки и более, а к ИБП можно подключить солнечные панели (в цену не входят).</p></details>
       <details><summary>Он шумит? Нужно обслуживать?</summary><p>Нет. ИБП работает тихо, без выхлопа и запаха, и не требует обслуживания — в отличие от генератора, которому нужен уход раз в год.</p></details>
       <details><summary>Это безопасно? Не загорится?</summary><p>Аккумуляторы герметичные (AGM) и пожаробезопасные, у ИБП двойная защита. Ставим в сухом тёплом помещении, место подберём на выезде.</p></details>
